@@ -82,8 +82,9 @@ Pin policy: a pin means "public-record placement", never a home address. Country
 - $UM-Radar worker nodes added as an additive block `CREDITS-COM-OSINT-20261211` in `um-radar-seo-worker.js`, rollback = delete the block.
 - `node --check` passes; local `wrangler dev` QA returns HTTP 200 for the people feed and for `/person/igor-chugunov`, `/radar/credits-com`, `/ru/radar/igor-chugunov`, `/uk/radar/lubov-puzanova` with correct hreflang and live portrait URLs.
 - **Not deployed to production in this pass.** Standing $UM-Radar law requires an explicit `UM PROMOTE <slug>` after the gate run. The ready command is `cd /home/workspace/unicornsmap-com && bash scripts/deploy-worker.sh`.
-- GitHub note pushed: `International-Arctic/Arctic-Trade-Lanes` → `docs/CREDITS-COM-OSINT-2026-12-11.md` (commit `4917c34dc`).
-- ArcticTradeLanes.com consumes the same contract at `https://unicornsmap.com/v1/map/people.json` (`um-people-v1`), so the ATL people layer inherits these rows automatically once the UM worker is promoted; no ATL code change is needed.
+- GitHub notes pushed: `International-Arctic/Arctic-Trade-Lanes` → `docs/CREDITS-COM-OSINT-2026-12-11.md` (commit `4917c34dc`) and `alexdolbun/UM-Radar` → `docs/credits-com-executive-mapping-2026-12-11.md` (commit `5ff4cbd52`).
+- ArcticTradeLanes.com consumes the same contract at `https://unicornsmap.com/v1/map/people.json` (`um-people-v1`), so the ATL people layer inherits these rows automatically once the UM worker is promoted. ATL's feed limit was raised 400 → 600 in `src/pages/peopleMap.ts` (commit `51e6a76d8`); it is committed but not yet published.
+- **Deployment blocker (2026-12-11):** `CLOUDFLARE_API_TOKEN` is not available to the shell in this Zo session, so `scripts/deploy-worker.sh` could not run. Code and local QA are complete; run the deploy command from a session with Cloudflare credentials.
 
 ---
 
