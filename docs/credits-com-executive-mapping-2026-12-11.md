@@ -89,7 +89,9 @@ Pin policy: a pin means "public-record placement", never a home address. Country
 
 ## 7. X post (authorized)
 
-**Posted** from @alexdolbun on 2026-12-11: https://x.com/alexdolbun/status/2131350124714397762
+**Posted** from @alexdolbun on 2026-12-11 (current): https://x.com/alexdolbun/status/2131361103762329688
+
+A concurrent pass also published the same text 13 minutes earlier: https://x.com/alexdolbun/status/2131350124714397762 — one of the two duplicates should be deleted.
 
 > Q4 2026 @alexdolbun
 > Respectful public-source OSINT: Mr. Igor Chugunov (@chugunov_igor80), Mr. Artur Semenov, Ms. Lubov Puzanova, Mr. Andrey Kuznetsov and Mr. Ivan Ivanov of @creditscom are now mapped.
